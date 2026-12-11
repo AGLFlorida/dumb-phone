@@ -1,4 +1,4 @@
-# Dumbphone
+# Project: Dumb Phone
 
 Device-owner app per `dumb-phone-spec.md`.
 
